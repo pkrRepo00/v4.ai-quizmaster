@@ -11,7 +11,7 @@ import ApiKeyModal from './components/ApiKeyModal';
 import { SparklesIcon } from './components/icons/SparklesIcon';
 
 const App: React.FC = () => {
-  const [apiKey, setApiKey] = useState<string | null>(process.env.API_KEY || null);
+  const [apiKey, setApiKey] = useState<string | null>(null);
   const [apiProvider, setApiProvider] = useState<ApiProvider>(ApiProvider.GOOGLE);
   const [appState, setAppState] = useState<AppState>(AppState.CONFIG);
   const [quizTopic, setQuizTopic] = useState<string>('');

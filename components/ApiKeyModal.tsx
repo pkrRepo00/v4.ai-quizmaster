@@ -87,7 +87,7 @@ const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ onApiKeySubmit }) => {
             />
           </div>
           <p className="text-xs text-center text-slate-500 dark:text-slate-400">
-            For production, it's recommended to set the API_KEY as an environment variable (for Google AI only).
+            Use a restricted test key. Requests go directly from this browser to the selected provider.
           </p>
           <button
             type="submit"
